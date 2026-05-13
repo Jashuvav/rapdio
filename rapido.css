@@ -1,0 +1,152 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: "Poppins", sans-serif;
+	background: #f3f4f6;
+	color: #141414;
+}
+
+.rapido-navbar {
+	background: #ffffff;
+	border-bottom: 1px solid #eceff3;
+}
+
+.brand-logo {
+	width: 74px;
+	height: 32px;
+	object-fit: contain;
+	border-radius: 8px;
+}
+
+.rapido-navbar .nav-link {
+	color: #1c1c1c;
+	font-weight: 500;
+	font-size: 0.98rem;
+	transition: color 0.2s ease;
+}
+
+.rapido-navbar .nav-link:hover,
+.rapido-navbar .nav-link.active {
+	color: #000000;
+}
+
+.hero-wrap {
+	padding-bottom: 2rem;
+}
+
+.hero-shell {
+	background: linear-gradient(135deg, #f7f8fb 0%, #eef1f6 100%);
+	border-radius: 28px;
+	padding: 2rem;
+	border: 1px solid #e8edf4;
+}
+
+.hero-title {
+	display: grid;
+	gap: 0.4rem;
+	font-size: clamp(2rem, 3.8vw, 3.55rem);
+	line-height: 1.1;
+	font-weight: 700;
+	margin-bottom: 0.75rem;
+}
+
+.hero-subtitle {
+	font-size: clamp(1rem, 1.3vw, 1.4rem);
+	color: #3f3f46;
+	margin-bottom: 1.4rem;
+}
+
+.ride-form {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0.75rem;
+}
+
+.ride-form input {
+	width: 100%;
+	border: 1px solid #cfd5df;
+	background: #ffffff;
+	border-radius: 12px;
+	padding: 0.95rem 1rem;
+	font-size: 1rem;
+	outline: none;
+}
+
+.ride-form input:focus {
+	border-color: #111111;
+	box-shadow: 0 0 0 2px rgba(255, 202, 30, 0.5);
+}
+
+.ride-form button {
+	grid-column: 1 / -1;
+	justify-self: start;
+	border: 1px solid #141414;
+	border-radius: 12px;
+	background: #ffca1e;
+	color: #141414;
+	font-weight: 700;
+	padding: 0.8rem 1.35rem;
+	line-height: 1;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ride-form button:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 9px 20px rgba(17, 17, 17, 0.15);
+}
+
+.hero-image-box {
+	border-radius: 22px;
+	overflow: hidden;
+}
+
+.hero-image {
+	width: 100%;
+	display: block;
+	object-fit: cover;
+}
+
+@media (max-width: 991.98px) {
+	.hero-shell {
+		padding: 1.25rem;
+	}
+
+	.rapido-navbar .navbar-collapse {
+		margin-top: 0.8rem;
+		border-top: 1px solid #eceff3;
+		padding-top: 0.8rem;
+	}
+
+	.rapido-navbar .nav-link {
+		padding-left: 0;
+	}
+}
+
+@media (max-width: 576px) {
+	.ride-form {
+		grid-template-columns: 1fr;
+	}
+
+	.ride-form button {
+		width: 100%;
+		justify-self: stretch;
+	}
+}
+
+.section4{
+    background-color: rgb(30,75,130);
+}
+.section4content{
+    color: white;
+}
+.section4content h1{
+    font-size: 50px;
+}
+.section4content p{
+    font-size: 33px;
+    margin-top: 50px;
+    line-height: 35px;
+}
